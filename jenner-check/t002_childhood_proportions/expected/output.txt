@@ -1,0 +1,21 @@
+                                                   The FREQ Procedure
+
+X_prop_onben_aschild_cat    Frequency    Percent
+-------------------------------------------------
+anone                               1     16.67
+b1-9%                               1     16.67
+d25-49%                             2     33.33
+f75+%                               2     33.33
+
+X_prop_os_aschild_cat    Frequency    Percent
+----------------------------------------------
+a<10%                            4     66.67
+b10-<50%                         1     16.67
+d75%+                            1     16.67
+
+X_child_not_cat    Frequency    Percent
+----------------------------------------
+aNone                      1     16.67
+b1-2                       2     33.33
+c3-9                       2     33.33
+d10+                       1     16.67

@@ -1,0 +1,19 @@
+                          YP matching: study-comparison candidate pairs within +/-0.03 pscore                           
+
+
+  Obs  _snz_uid  _pscore  snz_uid  pscore  _refmth  _hqual  _age_det
+-----  --------  -------  -------  ------  -------  ------  --------
+    1      1001     0.42     2001     0.4      167       1        17
+    2      1001     0.42     2002    0.44      167       1        17
+    3      1002     0.55     2005    0.58      167       1        17
+
+                          YP matching: study-comparison candidate pairs within +/-0.03 pscore                           
+
+                          YP matching: study-comparison candidate pairs within +/-0.03 pscore                           
+
+
+  Obs  _snz_uid  n_candidates
+-----  --------  ------------
+    1      1001             2
+    2      1002             1
+

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_format_library",
+  "source_file": "9 YP - Describe matched treatment and control groups and activities.sas",
+  "source_blob_sha": "8042cc11b3da6b03aa0f5ea5fc8dd594211f6b44",
+  "source_commit": "943dd555c178ab4734f1ac7924a63ece7f4d0a60",
+  "tier": "real_data",
+  "notes": "Publication value formats (region, nzdep, agelsch, nschool, months, earnings) defined verbatim from file 9, applied via put() into categorical profile variables (same put-into-category pattern as file 3 compile2) and tabulated by treatment group on a 10-row synthetic matched sample."
+}

@@ -1,0 +1,9 @@
+                               Monthly participation indicators and day counts per person                               
+
+
+  Obs  SNZ_UID  STARTDATE  ADDITIONAL_SERVICE_DATA  _TYPE_  _FREQ_  YPYPP_ID_1  YPYPP_ID_2  YPYPP_ID_3  YPYPP_ID_4  YPYPP_ID_5  YPYPP_ID_6  YPYPP_ID_7  YPYPP_DA_1  YPYPP_DA_2  YPYPP_DA_3  YPYPP_DA_4  YPYPP_DA_5  YPYPP_DA_6  YPYPP_DA_7
+-----  -------  ---------  -----------------------  ------  ------  ----------  ----------  ----------  ----------  ----------  ----------  ----------  ----------  ----------  ----------  ----------  ----------  ----------  ----------
+    1        1      19007  Y                             3       1           0           1           1           1           0           0           0           0          17          29          20           0           0           0
+    2        2      19024  N                             3       1           0           0           1           1           1           1           1           0           0          29          31          30          31          30
+    3        3      19093  Y                             3       1           0           0           0           0           1           0           0           0           0           0           0          16           0           0
+

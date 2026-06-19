@@ -1,0 +1,26 @@
+{
+    "_captured_at": "2026-06-19T09:09:09Z",
+    "_captured_run_id": "r_019edf23ea4977339fd6ef93e3483f43",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: Option OBS changed to 100.",
+        "NOTE: FORMAT bendur defined (7 ranges).",
+        "NOTE: FORMAT osdur defined (5 ranges).",
+        "NOTE: FORMAT nbrnot defined (5 ranges).",
+        "NOTE: Wrote childhood (6 rows, 15 columns)."
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    },
+    "output_contains": [
+        "f75+%",
+        "d75%+",
+        "c3-9"
+    ]
+}

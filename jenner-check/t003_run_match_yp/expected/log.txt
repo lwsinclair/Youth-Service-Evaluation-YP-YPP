@@ -1,0 +1,52 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA score1
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote score1 (8 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA score1
+
+
+NOTE: Read 8 rows from score1.
+NOTE: Wrote score1 (8 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA study_m
+
+
+NOTE: Read 8 rows from score1.
+NOTE: Wrote study_m (3 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA comparison_m
+
+
+NOTE: Read 8 rows from score1.
+NOTE: Wrote comparison_m (5 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table matchesa created.
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to YP matching: study-comparison candidate pairs within +/-0.03 pscore.
+NOTE: PROC PRINT data=matchesa
+
+NOTE: PROC PRINT completed: 3 observations printed, 7 variables
+NOTE: PROC SQL 
+
+NOTE: Table match_counts created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=match_counts
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables

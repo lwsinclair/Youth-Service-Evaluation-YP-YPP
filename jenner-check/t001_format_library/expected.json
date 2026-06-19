@@ -1,0 +1,25 @@
+{
+    "_captured_at": "2026-06-19T09:08:18Z",
+    "_captured_run_id": "r_019edf22d8d07491baf025fb259d6d02",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: Option OBS changed to 100.",
+        "NOTE: FORMAT region defined (17 ranges).",
+        "NOTE: Read 10 rows from DATALINES.",
+        "NOTE: Wrote profile (10 rows, 13 columns)."
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    },
+    "output_contains": [
+        "Auckland",
+        "d13-18mths",
+        "dGT$2500"
+    ]
+}

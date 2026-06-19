@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_childhood_proportions",
+  "source_file": "3 YPP YP - Create descriptive variables.sas",
+  "source_blob_sha": "bd8c528142376544a35385c362940d20e8b42d8a",
+  "source_commit": "943dd555c178ab4734f1ac7924a63ece7f4d0a60",
+  "tier": "real_data",
+  "notes": "bendur/osdur/nbrnot value formats and the compile2 childhood-history derivation (intnx days_since_birth, proportion-on-benefit, put-into-category) reproduced verbatim from file 3 on a 6-row synthetic per-child slice."
+}

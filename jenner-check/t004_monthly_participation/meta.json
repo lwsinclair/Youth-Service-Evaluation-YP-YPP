@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_monthly_participation",
+  "source_file": "3 YPP YP - Create descriptive variables.sas",
+  "source_blob_sha": "bd8c528142376544a35385c362940d20e8b42d8a",
+  "source_commit": "943dd555c178ab4734f1ac7924a63ece7f4d0a60",
+  "tier": "real_data",
+  "notes": "Spell-to-monthly expansion: the intnx month-window overlap day-count (four startdate/enddate vs window cases) reproduced verbatim from file 3, followed by proc summary nway idmin id sum=. Window collapsed from 90 months to a 6-month Jan-Jun 2012 span over a 3-spell synthetic file; day counts verified by hand (person1 Jan=17, Feb=29, Mar=20)."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_run_match_yp",
+  "source_file": "0 Libnames and macros.sas",
+  "source_blob_sha": "2e171c6a68a702aead3e9ceb89af334bcb0df8e4",
+  "source_commit": "943dd555c178ab4734f1ac7924a63ece7f4d0a60",
+  "tier": "real_data",
+  "notes": "run_match_yp_1 propensity-score matching macro from file 0. The study/comparison split written as two single-output DATA steps (keys _-prefixed on study side, original on comparison side); the proc sql cartesian self-join with exact-match keys and +/-0.03 pscore band is unchanged. Exercised on an 8-row synthetic score1; candidate pairs match by hand (1001->2001,2002; 1002->2005)."
+}
